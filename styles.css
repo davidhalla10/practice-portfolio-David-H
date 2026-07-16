@@ -1,79 +1,128 @@
-body {
-  background-color: #0A304C;
-  font-family: "Times New Roman", serif;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin: 0;
-  padding: 40px 20px;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-header {
-  text-align: center;
-  margin-bottom: 30px;
+html{
+    scroll-behavior:smooth;
 }
 
-h1 {
-  color: white;
-  text-align: center;
-  margin-bottom: 5px;
-  letter-spacing: 1px;
+body{
+
+    font-family:"Poppins",sans-serif;
+    background:#0A304C;
+    color:white;
+
 }
 
-header p {
-  color: white;
-  font-size: 18px;
-  font-style: italic;
+header{
+    top:0;
+    background:#08263d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
 }
 
-section {
-  width: 100%;
-  max-width: 700px;
-  margin-bottom: 30px;
-  text-align: center;
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
 }
 
-h2 {
-  color: white;
-  text-decoration: underline;
-  margin-bottom: 15px;
+nav a:hover{
+    color: #1a6fac;
 }
 
-p {
-  color: white;
-  font-size: 20px;
-  line-height: 1.5;
+.main{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:70px;
+    padding:80px;
 }
 
-table {
-  background-color: white;
-  margin: 0 auto;
-  border-collapse: collapse;
-  width: 100%;
-  max-width: 500px;
-  border: 3px solid white;
+.main img{
+    width:300px;
+    border-radius:50%;
+    border:3px solid white;
 }
 
-th {
-  background-color: #0A304C;
-  color: white;
+.main h2{
+    font-size:48px;
+}
+
+.main p{
+    margin:20px 0;
+    max-width:550px;
+    line-height:1.8;
+}
+
+.card{
+    background:white;
+    color:#0A304C;
+    margin:60px auto;
+    width:50%;
+    border-radius:20px;
+    padding:50px;
+}
+
+.about-text{
+    flex:1;
+}
+
+#about{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+#about img{
+    width:350px;
+    border-radius:15px;
+}
+
+.skill{
+    margin:30px 0;
+}
+
+table { 
+  background-color: #0A304C; 
+  margin: 0 auto; 
+  border-radius: 10px;
+  width: 100%; 
+  max-width: 500px; 
+  border: 3px solid #0A304C; 
+} 
+
+th { 
+  background-color: #0A304C; 
+  border-radius: 5px;
+  color: white; 
   padding: 10px;
-  border: 1px solid white;
-}
-
-td {
-  color: #0A304C;
-  font-weight: bold;
   font-size: 20px;
-  text-align: center;
-  padding: 10px;
-  border: 1px solid #0A304C;
+  border: 1px solid white; 
+} 
+
+td { 
+  color: white; 
+  font-weight: bold; 
+  font-size: 15px; 
+  text-align: center; 
+  padding: 10px; 
+  border-radius: 5px;
+  border: 1px solid white; 
 }
 
-address {
-  color: white;
-  font-style: normal;
-  text-align: center;
-  text-decoration: underline;
+.project{
+    margin-top:30px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
 }

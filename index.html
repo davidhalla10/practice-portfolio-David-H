@@ -3,20 +3,48 @@
 <head>
   <title>My Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
   <header>
-    <h1>David Halla</h1>
+    <h1>David Halla | Portfolio</h1>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
   </header>
 
-  <section>
-    <h2>About Me</h2>
-    <p>Student Software Engineer</p>
-    <p>I am a First Year University Student who is majoring in Computer Science. I am an aspiring software engineer who is eager to learn!</p>
+  <section class="main">
+
+    <img src="8B7091B8-08AF-452B-BE80-55BD6D59AFC4.PNG" alt="David Halla" />
+    <h2>Aspiring Software Engineer</h2>
+    <p>Computer Science Student passionate about software engineering, artificial intelligence, and full-stack development.</p>
+
   </section>
 
-  <section>
+  <section id="about" class="card">
+
+    <div class="about-text">
+
+      <h2>About Me</h2>
+      <p>I am a first-year Computer Science and LaunchCode student with a passion for creating software.</p>
+      <p>
+        Currently I'm building projects in JavaScript, HTML, CSS,
+        and C++. I enjoy learning new technologies and improving
+        my programming skills every day. I love playing golf and hanging out with my friends!
+      </p>
+    </div>
+    <img src="IMG_1587.JPG" alt="Golf Photo"/>
+  </section>
+
+  <section id="skills" class="card">
     <h2>Skills</h2>
     <table border=1>
       <tr>
@@ -33,17 +61,36 @@
       </tr>
       <tr>
         <td>HTML</td>
-        <td>Basic</td>
+        <td>Intermediate</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Intermediate</td>
       </tr>
     </table>
   </section>
 
-  <section>
-    <h2>Contact Me</h2>
-    <address>
-      570-926-0082 &bull; davidhalla10@gmail.com &bull; 3835 Green Pond Road, Bethlehem, PA
-    </address>
+  <section id="projects" class="card">
+    <h2>Projects</h2>
+    <div class="project">
+    <h3><a href="https://github.com/davidhalla10/terrain-ski-coach"
+            target="_blank"
+            rel="noreferrer noopener">Freestyle AI</a></h3>
+    <p>
+      An AI ski coaching application that analyzes skiing videos,
+      detects tricks, and provides feedback to help freestyle skiers
+      improve.
+    </p>
+    </div>
   </section>
 
-</body>
-</html>
+  <section id="contact" class="card">
+    <h2>Contact</h2>
+    <p>davidhalla10@gmail.com</p>
+    <p>(570) 926-0082</p>
+    <p>Albrightsville, Pennsylvania</p>
+  </section>
+
+  <footer>
+    <p>© 2026 David Halla</p>
+  </footer>
